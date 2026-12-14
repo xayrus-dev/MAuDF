@@ -58,6 +58,8 @@ gio set ~/Desktop/autopsy.desktop metadata::trusted true
 9. Create a terminal shortcut (optional)
 echo 'alias autopsy4="$HOME/Downloads/autopsy-4.23.1/bin/autopsy"' >> ~/.bashrc
 source ~/.bashrc
+
+
 To launch Autopsy anytime:
 autopsy4
 
